@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Auditoria Kamishibai</title>
+
+  <style>
+    /* Reset básico */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: Consolas, monospace;
+      background-image: url('Textura.png'); /* troque pelo caminho da sua imagem */
+      background-repeat: repeat;
+      background-size: auto;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 900px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .btn-auditoria {
+      background-color: #E2D4B7;
+      color: #000;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 18px 28px;
+      border-radius: 6px;
+      text-align: center;
+      font-size: 1.1rem;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      width: 100%;
+      max-width: 420px;
+    }
+
+    .btn-auditoria:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+    }
+
+    .dashboard {
+      width: 100%;
+      max-width: 100%;
+    }
+
+    .dashboard img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+    }
+
+    /* Ajustes para mobile */
+    @media (max-width: 600px) {
+      .btn-auditoria {
+        font-size: 1rem;
+        padding: 16px 20px;
+      }
+
+      .container {
+        padding: 16px;
+        gap: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a
+      class="btn-auditoria"
+      href="https://letiiciapires.github.io/MACKIE/"  /* troque pelo site de destino */
+      target="_blank"
+    >
+      Realizar Auditoria Kamishibai
+    </a>
+
+    <div class="dashboard">
+      <img src="Tear_Mackie.png" alt="Print do Dashboard" /> <!-- troque pela imagem do dashboard -->
+    </div>
+  </div>
+</body>
+</html>
